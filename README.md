@@ -1,0 +1,2 @@
+# satoshi_blockchein_genesisblock_keybase_private_satoshi_web.
+Verification de blockchein
